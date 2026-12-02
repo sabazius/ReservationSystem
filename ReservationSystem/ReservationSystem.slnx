@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ReservationSystem/ReservationSystem.csproj" />
+  <Project Path="ReservationSystem.BL/ReservationSystem.BL.csproj" />
+  <Project Path="ReservationSystem.DL/ReservationSystem.DL.csproj" />
+</Solution>
